@@ -4,9 +4,9 @@
 
 <h3>Tecnologias usadas:</h3>
 <ul>
-  <il>HTML</il>
-  <il>CSS</il>
-  <il>JavaScript</il>
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>JavaScript</li>
 </ul>
 
 
