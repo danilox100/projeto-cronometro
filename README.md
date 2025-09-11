@@ -9,4 +9,5 @@
   <li>JavaScript</li>
 </ul>
 
+<img src='https://github.com/danilox100/projeto-cronometro/blob/main/assets/Cronometro.png?raw=true'>
 
