@@ -6,7 +6,7 @@
 }
 
 .container {
-    display:flex;
+    display: flex;
     flex-direction: column;
     align-items: center;
     gap: 2rem;
@@ -20,7 +20,7 @@
 }
 
 .timer {
-    display:flex;
+    display: flex;
     font-size: 55px;
     font-weight: bold;
 }
@@ -39,7 +39,7 @@
     color: #525763;
 }
 
-#milli-seconds {
+#milliseconds {
     font-size: 30px;
     color: #525763;
 }
@@ -56,7 +56,7 @@
     border-radius: 30px;
     cursor: pointer;
     border: none;
-    transition: all .2s ease-in-out;
+    transition: all 0.2s ease-in-out;
 }
 
 .btn:hover {
@@ -66,11 +66,11 @@
 #startBtn {
     background-color: #0c41bb;
     color: white;
-
-
 }
 
-#pauseBtn, #resumeBtn {
+#pauseBtn,
+#resumeBtn {
     display: none;
-
+    background-color: #f0e9ca;
+    color: #0c41bb
 }
